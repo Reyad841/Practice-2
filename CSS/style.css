@@ -1,0 +1,21 @@
+#div{
+    background-color: blueviolet;
+}
+.head{
+    text-align: center;
+    background-color:aquamarine;
+    color: blue;
+    border: 1px solid black;
+}
+#para{
+    background-color: brown;
+    color: beige;
+    box-shadow: 5px 8px 10px 5px #353535;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ol{
+    background-color:blue;
+    box-shadow: 5px 10px 8px 5px #310303;
+    color: wheat;
+}
